@@ -54,7 +54,7 @@ TradeSimPro is a practitioner-built tool — every feature exists because it sol
 
 For inquiries, partnership, or licensing discussions:
 📧 [onvest@yahoo.com](mailto:onvest@yahoo.com)
-🌐 [app.onvest.com](https://app.onvest.com)
+🌐 [app.onvest.ai](https://app.onvest.ai)
 
 ---
 
